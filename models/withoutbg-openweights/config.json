@@ -1,0 +1,8 @@
+{
+  "model_type": "withoutbg-open-weights",
+  "variant": "oss",
+  "model_version": "10.12.4",
+  "pipeline": "routed",
+  "format": "onnx",
+  "sidecar": "withoutbg-open-weights.onnx.json"
+}

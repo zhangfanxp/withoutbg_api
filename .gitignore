@@ -1,0 +1,41 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.python-version.local
+
+# Model weights and incomplete downloads
+models/*
+!models/withoutbg-openweights/
+models/withoutbg-openweights/*
+!models/withoutbg-openweights/LICENSE
+!models/withoutbg-openweights/THIRD_PARTY_NOTICES.md
+!models/withoutbg-openweights/config.json
+!models/withoutbg-openweights/withoutbg-open-weights.onnx.json
+*.onnx
+*.onnx.data
+*.aria2
+
+# Local images and generated output
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# Logs, caches, and editor files
+logs/
+*.log
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+.idea/
+.vscode/

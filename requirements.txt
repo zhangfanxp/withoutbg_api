@@ -1,0 +1,9 @@
+withoutbg>=1.4,<2
+onnxruntime
+huggingface-hub
+pillow
+fastapi
+uvicorn
+python-multipart
+requests
+python-dotenv
